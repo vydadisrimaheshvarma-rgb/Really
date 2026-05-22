@@ -1,0 +1,57 @@
+{
+  "name": "AniZoneFlix FileStore v6.0",
+  "description": "High-performance Telegram FileStore bot with Zero-Buffering streaming engine.",
+  "keywords": [
+    "telegram",
+    "file",
+    "stream",
+    "download"
+  ],
+  "repository": "https://t.me/AniZoneFlix",
+  "env": {
+    "TG_BOT_TOKEN": {
+      "description": "Your Telegram Bot Token."
+    },
+    "APP_ID": {
+      "description": "Your API ID from my.telegram.org."
+    },
+    "API_HASH": {
+      "description": "Your API Hash from my.telegram.org."
+    },
+    "DATABASE_URL": {
+      "description": "MongoDB Connection String."
+    },
+    "CHANNEL_ID": {
+      "description": "Your DB channel ID."
+    },
+    "OWNER_ID": {
+      "description": "Your owner ID."
+    },
+    "WEBSITE_URL": {
+      "description": "The landing page domain (e.g. https://hunter-deploy.onrender.com)."
+    },
+    "SHORTENER_URL": {
+      "description": "Base API/Domain of shortener (e.g. https://arolinks.com)."
+    },
+    "SHORTENER_API_KEY": {
+      "description": "Your secret API key."
+    },
+    "WRAP_URL": {
+      "description": "The base query parameter URL (exact format: https://darkguruji.com/universtiesstudiess/?educationssinsurancess=)."
+    },
+    "WHITELIST_DOMAINS": {
+      "description": "Comma-separated safe domains."
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ],
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "eco"
+    }
+  }
+}
